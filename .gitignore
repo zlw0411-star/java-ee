@@ -12,10 +12,7 @@ derby.log
 # IDE
 .idea/
 *.iml
-.vscode/*
-!.vscode/tasks.json
-!.vscode/launch.json
-!.vscode/settings.json
+.vscode/
 
 # 系统文件
 .DS_Store
